@@ -13,7 +13,7 @@ Este projeto é um layout de página de viagens desenvolvido como parte dos meus
 
 🎯 Objetivo
 
-Praticar estruturação de páginas e estilização com CSS.
+Praticar estruturação de páginas, estilização com CSS e responsividade.
 
 🚀 Status
 
